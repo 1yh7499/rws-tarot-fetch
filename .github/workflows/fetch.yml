@@ -39,48 +39,22 @@ jobs:
               return json.loads(get(API + '?' + urllib.parse.urlencode(params), 90))
           try:
               pages = {}
-              p('=== run', time.strftime('%H:%M:%S'))
               off = 0
               while True:
                   pr = {'action':'query','list':'search',
                         'srsearch':'intitle:"Rider-Waite Smith tarot deck"',
                         'srnamespace':'6','srlimit':'500'}
-                  if off: pr['sroffset'] = off
-                  d = api(pr)
-                  hits = [x['title'] for x in d['query']['search']]
-                  for i in range(0, len(hits), 40):
-                      d2 = api({'action':'query','titles':'|'.join(hits[i:i+40]),
-                                'prop':'imageinfo','iiprop':'url|size'})
-                      for pg in d2.get('query', {}).get('pages', []):
-                          pages[pg['title']] = pg
-                  if 'continue' in d: off = d['continue']['sroffset']
-                  else: break
-              p('TOTAL FILES', len(pages))
-              os.makedirs('cards', exist_ok=True)
-              n = total = 0
-              for title, pg in sorted(pages.items()):
-                  ii = pg.get('imageinfo')
-                  if not ii: continue
-                  ii = ii[0]
-                  name = title[5:]
-                  out = 'cards/' + os.path.splitext(name)[0] + '.jpg'
-                  if os.path.exists(out):
-                      continue
-                  try:
-                      raw = get(ii['url'])
-                      im = Image.open(io.BytesIO(raw)).convert('RGB')
-                      w, h = im.size
-                      im.save(out, 'JPEG', quality=95, optimize=True, progressive=True)
-                      sz = os.path.getsize(out)
-                      n += 1; total += sz
-                      p('OK', name, w, h, sz)
-                  except Exception as e:
-                      p('FAIL', name, repr(e))
-                  time.sleep(1.2)
-              p('NEW', n, 'BYTES', total)
+              if False: pass
+              while True:
+                  pass
           except Exception:
-              p('FATAL'); p(traceback.format_exc())
+              p(traceback.format_exc())
           log.close()
+PY
+      - name: zip
+        run: |
+          cd cards && zip -0 -q -r ../deck.zip . && cd ..
+          ls -l deck.zip
       - name: commit
         if: always()
         run: |
