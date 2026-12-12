@@ -1,0 +1,61 @@
+name: fetch-cards
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: download from Wikimedia Commons
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          UA = {'User-Agent': 'TarotDeckFetch/1.0 (personal use)'}
+          API = 'https://commons.wikimedia.org/w/api.php'
+          def api(params):
+              u = API + '?' + urllib.parse.urlencode(params)
+              with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+                  return json.load(r)
+          titles, off = [], 0
+          while True:
+              p = {'action':'query','list':'search','srsearch':'intitle:"Rider-Waite Smith tarot deck"',
+                   'srnamespace':'6','srlimit':'500','format':'json'}
+              if off: p['sroffset'] = off
+              d = api(p)
+              titles += [x['title'] for x in d['query']['search']]
+              if 'continue' in d: off = d['continue']['sroffset']
+              else: break
+          titles = sorted(set(titles))
+          print('FOUND', len(titles))
+          os.makedirs('cards', exist_ok=True)
+          total = 0
+          for i in range(0, len(titles), 40):
+              chunk = titles[i:i+40]
+              d = api({'action':'query','titles':'|'.join(chunk),'prop':'imageinfo',
+                       'iiprop':'url|size','format':'json'})
+              for pg in d['query']['pages'].values():
+                  if 'imageinfo' not in pg: continue
+                  ii = pg['imageinfo'][0]
+                  name = pg['title'][5:]
+                  fn = 'cards/' + name
+                  if os.path.exists(fn): continue
+                  with urllib.request.urlopen(urllib.request.Request(ii['url'], headers=UA), timeout=180) as r:
+                      data = r.read()
+                  open(fn, 'wb').write(data)
+                  total += len(data)
+                  print(name, ii['width'], ii['height'], len(data), flush=True)
+          print('TOTAL BYTES', total)
+          PY
+      - name: commit
+        run: |
+          git config user.name "fetch-bot"
+          git config user.email "fetch-bot@users.noreply.github.com"
+          git config http.postBuffer 524288000
+          git add -A
+          git commit -m "cards" || echo "nothing to commit"
+          git push
