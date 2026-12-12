@@ -8,29 +8,38 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+      - name: deps
+        run: pip install --quiet Pillow
       - name: download from Wikimedia Commons
         continue-on-error: true
         run: |
           python3 - <<'PY' 2>&1
-          import json, os, traceback, urllib.parse, urllib.request
-          UA = {'User-Agent': 'TarotDeckFetch/1.0 (https://github.com/1yh7499/rws-tarot-fetch)'}
+          import io, json, os, time, traceback, urllib.parse, urllib.request
+          from PIL import Image
+          UA = {'User-Agent': 'TarotDeckFetcher/1.0 (https://github.com/1yh7499/rws-tarot-fetch; 3793183413@qq.com)'}
           API = 'https://commons.wikimedia.org/w/api.php'
           log = open('log.txt', 'a')
           def p(*a):
               s = ' '.join(str(x) for x in a)
               print(s, flush=True); log.write(s + '\n'); log.flush()
+          def get(url, timeout=180, tries=6):
+              for k in range(tries):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                          return r.read()
+                  except urllib.error.HTTPError as e:
+                      if e.code in (429, 503) and k < tries - 1:
+                          time.sleep(5 * (k + 1)); continue
+                      raise
           def api(params):
-              params = dict(params)
-              params['format'] = 'json'; params['formatversion'] = '2'
-              u = API + '?' + urllib.parse.urlencode(params)
-              with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90) as r:
-                  return json.load(r)
+              params = dict(params); params['format'] = 'json'; params['formatversion'] = '2'
+              return json.loads(get(API + '?' + urllib.parse.urlencode(params), 90))
           try:
               pages = {}
-              p('--- strategy B: search intitle ---')
+              p('=== run', time.strftime('%H:%M:%S'))
               off = 0
               while True:
                   pr = {'action':'query','list':'search',
@@ -39,10 +48,8 @@ jobs:
                   if off: pr['sroffset'] = off
                   d = api(pr)
                   hits = [x['title'] for x in d['query']['search']]
-                  p('B page', len(hits))
                   for i in range(0, len(hits), 40):
-                      chunk = hits[i:i+40]
-                      d2 = api({'action':'query','titles':'|'.join(chunk),
+                      d2 = api({'action':'query','titles':'|'.join(hits[i:i+40]),
                                 'prop':'imageinfo','iiprop':'url|size'})
                       for pg in d2.get('query', {}).get('pages', []):
                           pages[pg['title']] = pg
@@ -50,26 +57,29 @@ jobs:
                   else: break
               p('TOTAL FILES', len(pages))
               os.makedirs('cards', exist_ok=True)
-              n = 0; total = 0
+              n = total = 0
               for title, pg in sorted(pages.items()):
                   ii = pg.get('imageinfo')
                   if not ii: continue
                   ii = ii[0]
                   name = title[5:]
-                  fn = 'cards/' + name
-                  if os.path.exists(fn): continue
+                  out = 'cards/' + os.path.splitext(name)[0] + '.jpg'
+                  if os.path.exists(out):
+                      continue
                   try:
-                      with urllib.request.urlopen(urllib.request.Request(ii['url'], headers=UA), timeout=180) as r:
-                          data = r.read()
-                      open(fn, 'wb').write(data)
-                      n += 1; total += len(data)
-                      p(name, ii.get('width'), ii.get('height'), len(data))
+                      raw = get(ii['url'])
+                      im = Image.open(io.BytesIO(raw)).convert('RGB')
+                      w, h = im.size
+                      im.save(out, 'JPEG', quality=95, optimize=True, progressive=True)
+                      sz = os.path.getsize(out)
+                      n += 1; total += sz
+                      p('OK', name, w, h, sz)
                   except Exception as e:
-                      p('DL FAIL', name, repr(e))
-              p('DOWNLOADED', n, 'BYTES', total)
+                      p('FAIL', name, repr(e))
+                  time.sleep(1.2)
+              p('NEW', n, 'BYTES', total)
           except Exception:
-              p('FATAL')
-              p(traceback.format_exc())
+              p('FATAL'); p(traceback.format_exc())
           log.close()
       - name: commit
         if: always()
