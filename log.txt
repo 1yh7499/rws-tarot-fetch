@@ -1,0 +1,7 @@
+--- strategy A: category files ---
+A got 0
+--- strategy B: search intitle ---
+B page 78
+B failed TypeError("string indices must be integers, not 'str'")
+TOTAL FILES 0
+DOWNLOADED 0 BYTES 0
