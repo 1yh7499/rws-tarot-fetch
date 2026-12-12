@@ -23,43 +23,31 @@ jobs:
               s = ' '.join(str(x) for x in a)
               print(s, flush=True); log.write(s + '\n'); log.flush()
           def api(params):
-              params = dict(params); params['format'] = 'json'
+              params = dict(params)
+              params['format'] = 'json'; params['formatversion'] = '2'
               u = API + '?' + urllib.parse.urlencode(params)
               with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90) as r:
                   return json.load(r)
           try:
               pages = {}
-              p('--- strategy A: category files ---')
-              try:
-                  d = api({'action':'query','generator':'categorymembers',
-                           'gcmtitle':'Category:Rider-Waite Tarot','gcmtype':'file',
-                           'gcmlimit':'500','prop':'imageinfo','iiprop':'url|size'})
-                  for pg in d.get('query', {}).get('pages', []):
-                      pages[pg['title']] = pg
-                  p('A got', len(pages))
-              except Exception as e:
-                  p('A failed', repr(e))
               p('--- strategy B: search intitle ---')
-              try:
-                  off = 0
-                  while True:
-                      pr = {'action':'query','list':'search',
-                            'srsearch':'intitle:"Rider-Waite Smith tarot deck"',
-                            'srnamespace':'6','srlimit':'500'}
-                      if off: pr['sroffset'] = off
-                      d = api(pr)
-                      hits = [x['title'] for x in d['query']['search']]
-                      p('B page', len(hits))
-                      for i in range(0, len(hits), 40):
-                          chunk = hits[i:i+40]
-                          d2 = api({'action':'query','titles':'|'.join(chunk),
-                                    'prop':'imageinfo','iiprop':'url|size'})
-                          for pg in d2.get('query', {}).get('pages', []):
-                              pages[pg['title']] = pg
-                      if 'continue' in d: off = d['continue']['sroffset']
-                      else: break
-              except Exception as e:
-                  p('B failed', repr(e))
+              off = 0
+              while True:
+                  pr = {'action':'query','list':'search',
+                        'srsearch':'intitle:"Rider-Waite Smith tarot deck"',
+                        'srnamespace':'6','srlimit':'500'}
+                  if off: pr['sroffset'] = off
+                  d = api(pr)
+                  hits = [x['title'] for x in d['query']['search']]
+                  p('B page', len(hits))
+                  for i in range(0, len(hits), 40):
+                      chunk = hits[i:i+40]
+                      d2 = api({'action':'query','titles':'|'.join(chunk),
+                                'prop':'imageinfo','iiprop':'url|size'})
+                      for pg in d2.get('query', {}).get('pages', []):
+                          pages[pg['title']] = pg
+                  if 'continue' in d: off = d['continue']['sroffset']
+                  else: break
               p('TOTAL FILES', len(pages))
               os.makedirs('cards', exist_ok=True)
               n = 0; total = 0
