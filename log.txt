@@ -5,3 +5,85 @@ B page 78
 B failed TypeError("string indices must be integers, not 'str'")
 TOTAL FILES 0
 DOWNLOADED 0 BYTES 0
+--- strategy B: search intitle ---
+B page 78
+TOTAL FILES 78
+Ace of Cups (Rider-Waite Smith tarot deck).png 2100 3600 14114791
+Ace of Wands (Rider-Waite Smith tarot deck).png 2100 3600 14054607
+Death (Rider-Waite Smith tarot deck).png 2100 3600 13649341
+Eight of Cups (Rider-Waite Smith tarot deck).png 2100 3600 12818300
+Eight of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 14053956
+Eight of Swords (Rider-Waite Smith tarot deck).png 2100 3600 13856146
+Eight of Wands (Rider-Waite Smith tarot deck).png 2100 3600 11635733
+Five of Cups (Rider-Waite Smith tarot deck).png 2100 3600 11788800
+Five of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 13402768
+Five of Swords (Rider-Waite Smith tarot deck).png 2100 3600 12808092
+DL FAIL Five of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Four of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Four of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Four of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Four of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Judgement (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Justice (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL King of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL King of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL King of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL King of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Knight of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Knight of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Knight of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Knight of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Nine of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Nine of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Nine of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Nine of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL One of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL One of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Page of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Page of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Page of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Page of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Queen of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Queen of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Queen of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Queen of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Seven of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Seven of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Seven of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Seven of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Six of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Six of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Six of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Six of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Strength (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Temperance (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Ten of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Ten of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Ten of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Ten of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Chariot (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Devil (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Emperor (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Empress (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Fool (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Hanged Man (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Hermit (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Hierophant (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The High Priestess (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Lovers (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Magician (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Moon (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Star (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Sun (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The Tower (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL The World (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Three of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Three of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Three of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Three of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Two of Cups (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Two of Pentacles (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Two of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Two of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DL FAIL Wheel of Fortune (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
+DOWNLOADED 10 BYTES 132182534
