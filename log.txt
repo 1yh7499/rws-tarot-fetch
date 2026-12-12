@@ -87,3 +87,84 @@ DL FAIL Two of Swords (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your b
 DL FAIL Two of Wands (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
 DL FAIL Wheel of Fortune (Rider-Waite Smith tarot deck).png <HTTPError 429: 'Your bot is making too many requests. Please reduce your request rate or contact bot-traffic@wikimedia.org (f263c81)'>
 DOWNLOADED 10 BYTES 132182534
+=== run 03:21:11
+TOTAL FILES 78
+OK Ace of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2591386
+OK Ace of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2539892
+OK Death (Rider-Waite Smith tarot deck).png 2100 3600 2802306
+OK Eight of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2180525
+OK Eight of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2498538
+OK Eight of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2485831
+OK Eight of Wands (Rider-Waite Smith tarot deck).png 2100 3600 1927588
+OK Five of Cups (Rider-Waite Smith tarot deck).png 2100 3600 1873483
+OK Five of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2403437
+OK Five of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2248976
+OK Five of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2252892
+OK Four of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2035728
+OK Four of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2459516
+OK Four of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2328178
+OK Four of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2138549
+OK Judgement (Rider-Waite Smith tarot deck).png 2100 3600 2751263
+OK Justice (Rider-Waite Smith tarot deck).png 2100 3600 2676087
+OK King of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2585460
+OK King of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2172909
+OK King of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2536839
+OK King of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2775705
+OK Knight of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2553153
+OK Knight of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 1968513
+OK Knight of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2310403
+OK Knight of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2914131
+OK Nine of Cups (Rider-Waite Smith tarot deck).png 2100 3600 1966434
+OK Nine of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2173754
+OK Nine of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2157035
+OK Nine of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2407332
+OK One of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2550405
+OK One of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2492373
+OK Page of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2858625
+OK Page of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 1987367
+OK Page of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2349190
+OK Page of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2611391
+OK Queen of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2073020
+OK Queen of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2601171
+OK Queen of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2217593
+OK Queen of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2721405
+OK Seven of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2107591
+OK Seven of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2781397
+OK Seven of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2200247
+OK Seven of Wands (Rider-Waite Smith tarot deck).png 2100 3600 1930617
+OK Six of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2764131
+OK Six of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2566720
+OK Six of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2743052
+OK Six of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2415731
+OK Strength (Rider-Waite Smith tarot deck).png 2100 3600 2267980
+OK Temperance (Rider-Waite Smith tarot deck).png 2100 3600 2991863
+OK Ten of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2795862
+OK Ten of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2441659
+OK Ten of Swords (Rider-Waite Smith tarot deck).png 2100 3600 1832056
+OK Ten of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2326496
+OK The Chariot (Rider-Waite Smith tarot deck).png 2100 3600 2483051
+OK The Devil (Rider-Waite Smith tarot deck).png 2100 3600 2342552
+OK The Emperor (Rider-Waite Smith tarot deck).png 2100 3600 2846451
+OK The Empress (Rider-Waite Smith tarot deck).png 2100 3600 2596733
+OK The Fool (Rider-Waite Smith tarot deck).png 2100 3600 2407010
+OK The Hanged Man (Rider-Waite Smith tarot deck).png 2100 3600 2937841
+OK The Hermit (Rider-Waite Smith tarot deck).png 2100 3600 1930148
+OK The Hierophant (Rider-Waite Smith tarot deck).png 2100 3600 2662258
+OK The High Priestess (Rider-Waite Smith tarot deck).png 2100 3600 2709662
+OK The Lovers (Rider-Waite Smith tarot deck).png 2100 3600 2979046
+OK The Magician (Rider-Waite Smith tarot deck).png 2100 3600 2211680
+OK The Moon (Rider-Waite Smith tarot deck).png 2100 3600 2520902
+OK The Star (Rider-Waite Smith tarot deck).png 2100 3600 2208832
+OK The Sun (Rider-Waite Smith tarot deck).png 2100 3600 2790110
+OK The Tower (Rider-Waite Smith tarot deck).png 2100 3600 2155761
+OK The World (Rider-Waite Smith tarot deck).png 2100 3600 2690396
+OK Three of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2462060
+OK Three of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2518043
+OK Three of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2036799
+OK Three of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2708050
+OK Two of Cups (Rider-Waite Smith tarot deck).png 2100 3600 2570809
+OK Two of Pentacles (Rider-Waite Smith tarot deck).png 2100 3600 2658096
+OK Two of Swords (Rider-Waite Smith tarot deck).png 2100 3600 2290716
+OK Two of Wands (Rider-Waite Smith tarot deck).png 2100 3600 2481043
+OK Wheel of Fortune (Rider-Waite Smith tarot deck).png 2100 3600 2751958
+NEW 78 BYTES 190293792
